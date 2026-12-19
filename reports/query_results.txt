@@ -1,0 +1,113 @@
+Q1: Top 5 fund houses by latest AUM
+         fund_house  aum_crore
+    SBI Mutual Fund  1250000.0
+ICICI Prudential MF  1074000.0
+   HDFC Mutual Fund   930000.0
+    Nippon India MF   700000.0
+  Kotak Mahindra MF   580000.0
+
+Q2: Average monthly NAV of SBI Bluechip (119551)
+  month  avg_nav
+2022-01    55.09
+2022-02    52.48
+2022-03    50.84
+2022-04    52.04
+2022-05    51.89
+2022-06    52.68
+2022-07    52.69
+2022-08    53.77
+2022-09    56.55
+2022-10    57.88
+2022-11    60.85
+2022-12    61.35
+
+Q3: SIP inflow year-on-year growth
+  month  sip_inflow_crore  yoy_pct
+2025-12           31002.0    17.17
+2025-11           30200.0    19.27
+2025-10           29529.0    16.61
+2025-09           29361.0    19.80
+2025-08           28265.0    20.04
+2025-07           28464.0    22.00
+2025-06           27274.0    28.28
+2025-05           26688.0    25.52
+2025-04           26632.0    30.73
+2025-03           25926.0    27.27
+2025-02           25999.0    35.50
+2025-01           26400.0    40.14
+
+Q4: Transaction value by state (Rs crore)
+         state    n  amount_cr
+        Punjab 2965      31.58
+    Tamil Nadu 2806      31.52
+Madhya Pradesh 2931      30.83
+     Rajasthan 2577      29.86
+       Gujarat 2780      29.84
+   West Bengal 2748      29.72
+     Telangana 2718      29.02
+         Delhi 2677      28.96
+ Uttar Pradesh 2695      28.54
+       Haryana 2736      27.96
+     Karnataka 2621      27.38
+   Maharashtra 2524      26.95
+
+Q5: Funds with expense ratio below 1 percent
+                                         scheme_name  expense_ratio_pct
+Nippon India Gilt Securities Fund - Regular - Growth               0.55
+        HDFC Short Term Debt Fund - Regular - Growth               0.56
+                Kotak Liquid Fund - Regular - Growth               0.60
+            SBI Bluechip Fund - Direct Plan - Growth               0.66
+           SBI Small Cap Fund - Direct Plan - Growth               0.72
+       Nippon India Large Cap Fund - Direct - Growth               0.72
+            ICICI Pru Liquid Fund - Regular - Growth               0.74
+                Axis Bluechip Fund - Direct - Growth               0.75
+        SBI Magnum Gilt Fund - Regular Plan - Growth               0.77
+   HDFC Mid-Cap Opportunities Fund - Direct - Growth               0.78
+                 ABSL Liquid Fund - Regular - Growth               0.79
+           ICICI Pru Bluechip Fund - Direct - Growth               0.80
+                      Nippon India ETF Nifty 50 BeES               0.89
+            HDFC Top 100 Fund - Direct Plan - Growth               0.92
+
+Q6: Average SIP amount by age group
+age_group  avg_sip
+    18-25  10953.0
+    26-35  10987.0
+    36-45  10886.0
+    46-55  11137.0
+      56+  11575.0
+
+Q7: Top 5 funds by Sharpe ratio
+                                 scheme_name category  sharpe_ratio
+    ICICI Pru Liquid Fund - Regular - Growth     Debt          7.68
+        Kotak Liquid Fund - Regular - Growth     Debt          6.18
+         ABSL Liquid Fund - Regular - Growth     Debt          5.14
+HDFC Short Term Debt Fund - Regular - Growth     Debt          1.84
+SBI Magnum Gilt Fund - Regular Plan - Growth     Debt          1.52
+
+Q8: Value split by transaction type
+transaction_type  amount_cr  pct
+         Lumpsum     205.98 58.5
+      Redemption     124.45 35.3
+             SIP      21.72  6.2
+
+Q9: Sector weights across equity portfolios
+        sector  total_weight
+       Banking         652.3
+            IT         455.5
+        Pharma         407.4
+    Automobile         323.6
+     Utilities         265.5
+          FMCG         229.1
+Infrastructure         192.2
+   Diversified         169.2
+       Telecom         145.6
+Consumer Goods         127.6
+          NBFC         119.1
+        Energy         117.9
+        Cement         105.0
+        Paints          89.9
+
+Q10: T30 vs B30 contribution
+city_tier  amount_cr  pct
+      B30     120.23 34.1
+      T30     231.93 65.9

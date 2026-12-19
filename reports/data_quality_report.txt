@@ -1,0 +1,25 @@
+01_fund_master.csv: shape=(40, 15), nulls=0
+02_nav_history.csv: shape=(46000, 3), nulls=0
+03_aum_by_fund_house.csv: shape=(90, 5), nulls=0
+04_monthly_sip_inflows.csv: shape=(48, 6), nulls=12
+05_category_inflows.csv: shape=(144, 3), nulls=0
+06_industry_folio_count.csv: shape=(21, 6), nulls=0
+07_scheme_performance.csv: shape=(40, 19), nulls=0
+08_investor_transactions.csv: shape=(32778, 13), nulls=0
+09_portfolio_holdings.csv: shape=(322, 8), nulls=0
+10_benchmark_indices.csv: shape=(8050, 3), nulls=0
+AMFI code validation: 40 master codes, 0 missing from NAV history []
+NAV: 46000 raw rows -> 46000 rows after cleaning/ffill
+Transactions: 32778 -> 32778 rows; KYC counts {'Verified': 30146, 'Pending': 2632}
+Performance: 0 negative Sharpe, 0 expense ratios outside 0.1-2.5%
+Loaded dim_fund: 40 rows
+Loaded fact_nav: 46000 rows
+Loaded dim_date: 1608 rows
+Loaded fact_transactions: 32778 rows
+Loaded fact_performance: 40 rows
+Loaded fact_portfolio: 322 rows
+Loaded fact_aum: 90 rows
+Loaded fact_sip_industry: 48 rows
+Loaded fact_category_inflows: 144 rows
+Loaded fact_folio: 21 rows
+Loaded fact_benchmark: 8050 rows
